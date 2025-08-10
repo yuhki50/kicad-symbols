@@ -27,6 +27,7 @@
   (lib (name Rohm)(type KiCad)(uri ${KIPRJMOD}/library/Rohm.kicad_sym)(options "")(descr ""))
   (lib (name STMicroelectronics)(type KiCad)(uri ${KIPRJMOD}/library/STMicroelectronics.kicad_sym)(options "")(descr ""))
   (lib (name Semtech)(type KiCad)(uri ${KIPRJMOD}/library/Semtech.kicad_sym)(options "")(descr ""))
+  (lib (name Skyworks)(type KiCad)(uri ${KIPRJMOD}/library/Skyworks.kicad_sym)(options "")(descr ""))
   (lib (name SwitchScience)(type KiCad)(uri ${KIPRJMOD}/library/SwitchScience.kicad_sym)(options "")(descr ""))
   (lib (name TDK)(type KiCad)(uri ${KIPRJMOD}/library/TDK.kicad_sym)(options "")(descr ""))
   (lib (name TexasInstruments)(type KiCad)(uri ${KIPRJMOD}/library/TexasInstruments.kicad_sym)(options "")(descr ""))
